@@ -19,14 +19,16 @@ Example:
 from _harness import run
 
 # ---- Diagnose BEFORE coding ----
-# Brute force:
-# Bounds:
+# Brute force: sorting and then checking
+# Bounds: 
 # Triggers:
 # Pattern:          because
 # Invariant:
 
 
 def longest_visit_streak(days):
+    hashMap = {}
+
     pass  # your code here
 
 
